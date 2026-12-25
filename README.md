@@ -8,9 +8,8 @@
 
 | Трасса «Овал» | Трасса «S-образная» |
 | :---: | :---: |
-| <img width="1024" height="768" alt="Овал" src="docs/oval.png" /> | <img width="1024" height="768" alt="S-кривая" src="docs/scurve.png" /> |
+| <img width="1024" height="768" alt="Овал" src="doc/oval.png" /> | <img width="1024" height="768" alt="S-кривая" src="doc/scurve.png" /> |
 
-*(Примечание: перетащите ваши скриншоты в папку `docs/` и замените ссылки выше на реальные изображения).*
 
 ## Ключевые возможности
 
